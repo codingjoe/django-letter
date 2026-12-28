@@ -58,7 +58,7 @@ expected rather than an issue to fix.
   (template render under `translation.override()`, then `premailer.transform()`
   with a resolved `base_url`) → `render_body()` → `parser.html_to_text()`. The
   plain-text body is derived from the *inlined* HTML, so behaviour that looks
-  like a template concern often lives in `parser.Node.__str__`.
+  like a template concern lives in `parser.Node.__str__`.
 - Email classes are found by walking subclasses: `get_email_classes()` recurses
   through `__subclasses__()` and counts a class only once it defines both
   `template_name` and `subject`. `django_letter/urls.py` mounts the debug pages
