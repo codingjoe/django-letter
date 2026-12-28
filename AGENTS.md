@@ -23,7 +23,7 @@ Everything runs through `uv`, which syncs the environment on `uv run`.
 `prek run <file1> <file2>` is the only way linting and formatting are applied.
 It drives the hooks in `.pre-commit-config.yaml` over the paths you pass. Its
 `no-commit-to-branch` hook fails on `main`, so an exit code of 1 there is
-expected rather than something to fix.
+expected rather than an issue to fix.
 
 `addopts` already carries `--cov --cov-report=term --cov-report=xml --tb=short -rxs`, so a plain `pytest` run rewrites `.coverage` and `coverage.xml`. Add
 `--no-cov` while iterating. CI runs Python 3.14 and 3.15 against Django 5.2,
